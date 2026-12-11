@@ -122,6 +122,7 @@ function decide(line: string): object {
   v.pending = null;
 
   const closeNum = Number(close);
+  if (!(closeNum > 0)) return HOLD; // a zero/negative close would poison log/EMA state
   const logClose = Math.log(closeNum);
   v.logs.push(logClose);
   if (v.logs.length === 1) {
