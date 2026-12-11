@@ -1,0 +1,8 @@
+# Never commit wallets, keys or secrets. The payout wallet is named only by
+# its public address in .makefun/owner.json.
+*.json
+!/.makefun/owner.json
+*.key
+*.pem
+.env
+node_modules/
